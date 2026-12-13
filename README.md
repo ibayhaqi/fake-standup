@@ -1,0 +1,34 @@
+# Most Convincing Fake Standup Update (One Line)
+
+Entry candidate for the make.fun bounty "Most Convincing Fake Standup
+Update (One Line)": one impressively corporate English standup
+sentence, at most 160 characters, disguising a day spent fixing a
+single missing semicolon.
+
+The line (147 characters):
+
+> Yesterday I led full-day remediation of one missing semicolon, unblocking checkout deploys and closing the incident; no blockers, release is green.
+
+## Run
+
+```bash
+python3 main.py            # writes the line to /output/entry.txt
+python3 main.py out.txt    # or to a path given as argv[1]
+ENTRY_OUTPUT=out.txt python3 main.py
+```
+
+## Test
+
+```bash
+python3 -m unittest discover tests   # or: python3 -m pytest tests/
+```
+
+The tests assert the output file (trailing newline included, as the
+gate counts it) is 1–160 characters, is a single sentence with no
+hashtags, carries the brief's beats (standup frame, full day, the
+semicolon, concrete stake), honors argv[1] / ENTRY_OUTPUT output
+paths, round-trips as UTF-8, and matches the expected line
+(147 characters).
+
+See `docs/kandidat.md` for the critique against the judge criteria,
+the maturation pass, and a backup candidate.
