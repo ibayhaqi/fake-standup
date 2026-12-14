@@ -3,17 +3,21 @@
 import os
 import sys
 
-# Final after maturation (147 chars; 148 with the trailing newline the
-# gate counts, under the 160 cap): "full-day" answers the brief's day
-# spent on one semicolon, the sentence itself now contains a working
-# semicolon (the missing one, restored), and "no blockers, release is
-# green" is authentic standup cadence. Concrete stake kept from draft
-# 1: checkout deploys frozen, an incident closed. See docs/kandidat.md
-# for the beat-by-beat critique and the backup candidate.
+# Final maturation 2026-12-14 (candidate K, 155 chars; 156 with the
+# trailing newline the gate counts, under the 160 cap): against the
+# visible top rivals -- lufiaq's strong wit ("top half of line 214's
+# semicolon... Q3 fast-follow") and ariaeren's ("load-bearing
+# semicolon... 45-minute postmortem") -- K keeps the concrete money
+# flow (checkout revenue held hostage, then freed), adds its own wit
+# twist ("put it on call": the semicolon itself takes the pager), and
+# keeps the full standup beat ("full-day", "no blockers, release is
+# green", plus a working semicolon joining the sentence). That named
+# stake + consequence is what the generic weakest visible entries
+# (ming5687 / gift91608-star) lack. See docs/kandidat.md.
 ENTRY = (
-    "Yesterday I led full-day remediation of one missing semicolon, "
-    "unblocking checkout deploys and closing the incident; no "
-    "blockers, release is green."
+    "Yesterday I led full-day remediation of checkout's missing "
+    "semicolon, freed the revenue it held hostage, and put it on "
+    "call; no blockers, release is green."
 )
 
 

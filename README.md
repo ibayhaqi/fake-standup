@@ -5,9 +5,9 @@ Update (One Line)": one impressively corporate English standup
 sentence, at most 160 characters, disguising a day spent fixing a
 single missing semicolon.
 
-The line (147 characters):
+The line (155 characters):
 
-> Yesterday I led full-day remediation of one missing semicolon, unblocking checkout deploys and closing the incident; no blockers, release is green.
+> Yesterday I led full-day remediation of checkout's missing semicolon, freed the revenue it held hostage, and put it on call; no blockers, release is green.
 
 ## Run
 
@@ -28,7 +28,7 @@ gate counts it) is 1–160 characters, is a single sentence with no
 hashtags, carries the brief's beats (standup frame, full day, the
 semicolon, concrete stake), honors argv[1] / ENTRY_OUTPUT output
 paths, round-trips as UTF-8, and matches the expected line
-(147 characters).
+(155 characters).
 
 See `docs/kandidat.md` for the critique against the judge criteria,
 the maturation pass, and a backup candidate.

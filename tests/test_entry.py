@@ -5,9 +5,9 @@ import tempfile
 import unittest
 
 EXPECTED = (
-    "Yesterday I led full-day remediation of one missing semicolon, "
-    "unblocking checkout deploys and closing the incident; no "
-    "blockers, release is green."
+    "Yesterday I led full-day remediation of checkout's missing "
+    "semicolon, freed the revenue it held hostage, and put it on "
+    "call; no blockers, release is green."
 )
 
 
@@ -37,7 +37,7 @@ class TestEntry(unittest.TestCase):
         self.assertEqual(content, EXPECTED + "\n")
 
     def test_character_count(self):
-        self.assertEqual(len(EXPECTED), 147)
+        self.assertEqual(len(EXPECTED), 155)
         self.assertLessEqual(len(EXPECTED) + 1, 160)
 
     def test_single_sentence(self):
@@ -51,7 +51,8 @@ class TestEntry(unittest.TestCase):
         lowered = EXPECTED.lower()
         # Standup frame, whole day, the semicolon, concrete stake.
         for marker in ("yesterday", "full-day", "semicolon",
-                       "checkout deploys", "incident", "no blockers"):
+                       "checkout", "revenue", "hostage", "on call",
+                       "no blockers"):
             self.assertIn(marker, lowered)
         # The restored semicolon itself does the joining.
         self.assertIn(";", EXPECTED)
