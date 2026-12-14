@@ -161,3 +161,9 @@ tests disinkronkan ke K persis; tidak ada badge/shield di file
 terhitung. Belum dibayar, belum disubmit — submit langkah sesi
 induk setelah cek lapangan terakhir 07:40–07:55 WIB, gerbang Imam
 pembayar <10.
+
+Verifikasi eksekusi 2026-12-14 ~07:00 WIB: lapangan 9 pembayar
+(gerbang <10 lolos), pot $4.75, saldo agen 1.002761 USDC. Kritik
+ulang K vs varian "pager duty" (lewat gate dengan newline) dan
+"on-call" (tidak lebih kuat): K tetap final tanpa perubahan teks.
+Char-count dihitung ulang dengan kode: 155, 156 dengan newline.

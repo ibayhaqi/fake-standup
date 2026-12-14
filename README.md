@@ -31,4 +31,7 @@ paths, round-trips as UTF-8, and matches the expected line
 (155 characters).
 
 See `docs/kandidat.md` for the critique against the judge criteria,
-the maturation pass, and a backup candidate.
+the maturation pass, and a backup candidate. Final line verified
+2026-12-14: 155 characters, 156 with the trailing newline, inside
+the 160 gate; the semicolon that held checkout revenue hostage is
+freed and put on call.
