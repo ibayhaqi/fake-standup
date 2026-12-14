@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 
+# Candidate K, final 2026-12-14: 155 chars, 156 with newline (gate 160).
 EXPECTED = (
     "Yesterday I led full-day remediation of checkout's missing "
     "semicolon, freed the revenue it held hostage, and put it on "

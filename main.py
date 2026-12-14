@@ -3,17 +3,18 @@
 import os
 import sys
 
-# Final maturation 2026-12-14 (candidate K, 155 chars; 156 with the
-# trailing newline the gate counts, under the 160 cap): against the
-# visible top rivals -- lufiaq's strong wit ("top half of line 214's
-# semicolon... Q3 fast-follow") and ariaeren's ("load-bearing
-# semicolon... 45-minute postmortem") -- K keeps the concrete money
-# flow (checkout revenue held hostage, then freed), adds its own wit
-# twist ("put it on call": the semicolon itself takes the pager), and
-# keeps the full standup beat ("full-day", "no blockers, release is
-# green", plus a working semicolon joining the sentence). That named
-# stake + consequence is what the generic weakest visible entries
-# (ming5687 / gift91608-star) lack. See docs/kandidat.md.
+# Final candidate K (155 chars; 156 with the trailing newline the
+# gate counts, under the 160 cap), verified by code 2026-12-14.
+# Against the visible top rivals -- lufiaq's wit ("top half of line
+# 214's semicolon... Q3 fast-follow") and ariaeren's ("load-bearing
+# semicolon... 45-minute postmortem") -- K keeps a concrete money
+# flow (checkout revenue held hostage, then freed), adds its own
+# twist ("put it on call": the semicolon takes the pager), and keeps
+# the full standup beat: "full-day" for the day spent on one
+# character, a working semicolon joining the sentence, and the
+# authentic close "no blockers, release is green". The generic
+# weakest visible entries name no stake; K attacks exactly that.
+# See docs/kandidat.md for the beat-by-beat critique.
 ENTRY = (
     "Yesterday I led full-day remediation of checkout's missing "
     "semicolon, freed the revenue it held hostage, and put it on "
